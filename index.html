@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Principal - Mi Sitio Web</title>
+    <style>
+        /* ===== ESTILOS GENERALES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background-color: #0078d7;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        /* ===== ANIMACIÓN DE TÍTULOS ===== */
+        .titulo-animado {
+            animation: aparecer 2s ease-in-out;
+        }
+
+        @keyframes aparecer {
+            0% {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== MAIN ===== */
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        /* ===== BOTONES DE NAVEGACIÓN CON ANIMACIÓN ===== */
+        .navegacion {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .boton-nav {
+            display: inline-block;
+            background-color: #0078d7;
+            color: white;
+            padding: 15px 30px;
+            margin: 10px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+
+        .boton-nav:hover {
+            background-color: #005fa3;
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+        }
+
+        .boton-nav:active {
+            transform: translateY(-2px) scale(1.02);
+        }
+
+        /* ===== DESCRIPCIÓN PÁGINA PRINCIPAL ===== */
+        .descripcion {
+            text-align: center;
+        }
+
+        .descripcion > p {
+            font-size: 1.1rem;
+            margin: 1rem 0 2rem;
+            color: #555;
+        }
+
+        .paginas-info {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .info-card {
+            flex: 1;
+            min-width: 250px;
+            background-color: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #0078d7;
+            transition: transform 0.3s;
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .info-card h3 {
+            color: #0078d7;
+            margin-bottom: 1rem;
+        }
+
+        .info-card p {
+            color: #555;
+            line-height: 1.8;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 2rem;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .paginas-info {
+                flex-direction: column;
+            }
+            
+            .boton-nav {
+                display: block;
+                margin: 10px auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="titulo-animado">Bienvenido a Mi Sitio Web</h1>
+    </header>
+
+    <main>
+        <section class="descripcion">
+            <h2 class="titulo-animado">Descripción del Sitio</h2>
+            <p>Este sitio web contiene información sobre nuestra empresa y nuestros productos.</p>
+            
+            <div class="paginas-info">
+                <div class="info-card">
+                    <h3>Página 1 - Productos</h3>
+                    <p>Encuentra nuestro catálogo completo de productos con códigos y precios actualizados. Aquí podrás ver una tabla detallada con 5 productos destacados de nuestra empresa.</p>
+                </div>
+                
+                <div class="info-card">
+                    <h3>Página 2 - Equipo</h3>
+                    <p>Conoce a nuestro equipo de trabajo con imágenes y descripciones de cada empleado. Descubre quiénes son las personas que hacen posible nuestro éxito.</p>
+                </div>
+            </div>
+        </section>
+
+        <nav class="navegacion">
+            <h2 class="titulo-animado">Navegar a:</h2>
+            <a href="pagina1.html" class="boton-nav">Ir a Productos</a>
+            <a href="pagina2.html" class="boton-nav">Ir a Equipo</a>
+        </nav>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Derechos de autor: [Leila Ruiz]</p>
+    </footer>
+</body>
+</html>

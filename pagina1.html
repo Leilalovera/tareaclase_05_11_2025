@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - Mi Sitio Web</title>
+    <style>
+        /* ===== ESTILOS GENERALES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background-color: #0078d7;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        /* ===== ANIMACIÓN DE TÍTULOS ===== */
+        .titulo-animado {
+            animation: aparecer 2s ease-in-out;
+        }
+
+        @keyframes aparecer {
+            0% {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== MAIN ===== */
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        /* ===== TABLA DE PRODUCTOS CON ESTILOS ===== */
+        .tabla-productos {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .tabla-productos thead {
+            background-color: #0078d7;
+            color: white;
+        }
+
+        .tabla-productos th,
+        .tabla-productos td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .tabla-productos th {
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .tabla-productos tbody tr {
+            transition: background-color 0.3s;
+        }
+
+        .tabla-productos tbody tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        .tabla-productos tbody tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        .tabla-productos tbody tr:nth-child(odd) {
+            background-color: white;
+        }
+
+        /* ===== BOTONES DE NAVEGACIÓN CON ANIMACIÓN ===== */
+        .navegacion {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .boton-nav {
+            display: inline-block;
+            background-color: #0078d7;
+            color: white;
+            padding: 15px 30px;
+            margin: 10px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+
+        .boton-nav:hover {
+            background-color: #005fa3;
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+        }
+
+        .boton-nav:active {
+            transform: translateY(-2px) scale(1.02);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 2rem;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .boton-nav {
+                display: block;
+                margin: 10px auto;
+            }
+            
+            .tabla-productos {
+                font-size: 14px;
+            }
+            
+            .tabla-productos th,
+            .tabla-productos td {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="titulo-animado">Catálogo de Productos</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2 class="titulo-animado">Nuestros Productos</h2>
+            
+            <table class="tabla-productos">
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Producto</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>P001</td>
+                        <td>Laptop HP Core i7</td>
+                        <td>₲6.500.000</td>
+                    </tr>
+                    <tr>
+                        <td>P002</td>
+                        <td>Mouse Inalámbrico Logitech</td>
+                        <td>₲180.000</td>
+                    </tr>
+                    <tr>
+                        <td>P003</td>
+                        <td>Teclado Mecánico RGB</td>
+                        <td>₲540.000</td>
+                    </tr>
+                    <tr>
+                        <td>P004</td>
+                        <td>Monitor 24" Full HD</td>
+                        <td>₲1.300.000</td>
+                    </tr>
+                    <tr>
+                        <td>P005</td>
+                        <td>Auriculares Bluetooth</td>
+                        <td>₲865.000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <nav class="navegacion">
+            <h3 class="titulo-animado">Navegación</h3>
+            <a href="index.html" class="boton-nav">Página Principal</a>
+            <a href="pagina2.html" class="boton-nav">Ir a Equipo</a>
+        </nav>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Derechos de autor: [Leila Ruiz]</p>
+    </footer>
+</body>
+</html>

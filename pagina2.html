@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestro Equipo - Mi Sitio Web</title>
+    <style>
+        /* ===== ESTILOS GENERALES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background-color: #0078d7;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        /* ===== ANIMACIÓN DE TÍTULOS ===== */
+        .titulo-animado {
+            animation: aparecer 2s ease-in-out;
+        }
+
+        @keyframes aparecer {
+            0% {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== MAIN ===== */
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        /* ===== GALERÍA DE EMPLEADOS ===== */
+        .galeria-empleados {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .empleado-card {
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .empleado-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        /* ===== IMÁGENES CON ANIMACIÓN ===== */
+        .img-empleado {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            border: 4px solid #0078d7;
+            transition: transform 0.5s, border-color 0.5s;
+            animation: aparecer 1.5s ease-in-out;
+        }
+
+        .img-empleado:hover {
+            transform: scale(1.1) rotate(5deg);
+            border-color: #ffdf00;
+        }
+
+        .empleado-card h3 {
+            color: #0078d7;
+            margin: 1rem 0 0.5rem;
+        }
+
+        .empleado-card p {
+            color: #555;
+            margin: 0.5rem 0;
+        }
+
+        .empleado-card p strong {
+            color: #0078d7;
+        }
+
+        /* ===== BOTONES DE NAVEGACIÓN CON ANIMACIÓN ===== */
+        .navegacion {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .boton-nav {
+            display: inline-block;
+            background-color: #0078d7;
+            color: white;
+            padding: 15px 30px;
+            margin: 10px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+
+        .boton-nav:hover {
+            background-color: #005fa3;
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+        }
+
+        .boton-nav:active {
+            transform: translateY(-2px) scale(1.02);
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 2rem;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .boton-nav {
+                display: block;
+                margin: 10px auto;
+            }
+            
+            .galeria-empleados {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="titulo-animado">Nuestro Equipo de Trabajo</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2 class="titulo-animado">Conoce a Nuestro Equipo</h2>
+            
+            <div class="galeria-empleados">
+                <div class="empleado-card">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300" alt="Juan Pérez" class="img-empleado">
+                    <h3>Juan Pérez</h3>
+                    <p><strong>Cargo:</strong> Gerente General</p>
+                    <p>Responsable de la dirección estratégica de la empresa y toma de decisiones ejecutivas.</p>
+                </div>
+
+                <div class="empleado-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300" alt="María González" class="img-empleado">
+                    <h3>María González</h3>
+                    <p><strong>Cargo:</strong> Jefa de Ventas</p>
+                    <p>Lidera el equipo de ventas y gestiona las relaciones con clientes importantes.</p>
+                </div>
+
+                <div class="empleado-card">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=300" alt="Carlos Ramírez" class="img-empleado">
+                    <h3>Carlos Ramírez</h3>
+                    <p><strong>Cargo:</strong> Desarrollador Web</p>
+                    <p>Encargado del desarrollo y mantenimiento de aplicaciones web de la empresa.</p>
+                </div>
+
+                <div class="empleado-card">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300" alt="Ana Martínez" class="img-empleado">
+                    <h3>Ana Martínez</h3>
+                    <p><strong>Cargo:</strong> Diseñadora Gráfica</p>
+                    <p>Crea contenido visual y diseños para campañas de marketing y comunicación.</p>
+                </div>
+
+                <div class="empleado-card">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300" alt="Luis Torres" class="img-empleado">
+                    <h3>Luis Torres</h3>
+                    <p><strong>Cargo:</strong> Soporte Técnico</p>
+                    <p>Brinda asistencia técnica a clientes y mantenimiento de equipos informáticos.</p>
+                </div>
+            </div>
+        </section>
+
+        <nav class="navegacion">
+            <h3 class="titulo-animado">Navegación</h3>
+            <a href="index.html" class="boton-nav">Página Principal</a>
+            <a href="pagina1.html" class="boton-nav">Ir a Productos</a>
+        </nav>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Derechos de autor: [Leila Ruiz]</p>
+    </footer>
+</body>
+</html>
